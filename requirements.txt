@@ -1,0 +1,7 @@
+manim
+streamlit
+ollama
+numpy
+requests
+Pillow
+watchdog
